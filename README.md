@@ -2,6 +2,6 @@
 
 ## Members:
 - Jansen Baloaloa
-- *Insert name here*
+- *Domnique Acoasta*
 - *Insert name here*
 - *Insert name here*
